@@ -1,0 +1,4 @@
+FromPage,Link,Type,Status,Depth
+"https://www.somaiya.edu/en","https://www.somaiya.edu/en/naac/",INTERNAL,OK,0
+"https://www.somaiya.edu/en/naac","https://www.somaiya.edu/en/about-iqac/",INTERNAL,OK,1
+"https://www.somaiya.edu/en/about-iqac","https://www.somaiya.edu/en/mandatory-disclosure/",INTERNAL,OK,2
