@@ -54,15 +54,18 @@
     </dependencies>
 
 <build>
-    <finalName>somaiya-link-tester-app</finalName>
-
     <plugins>
         <plugin>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-maven-plugin</artifactId>
+            <version>3.2.5</version>
+            <configuration>
+                <mainClass>com.somaiya.tester.SomaiyaLinkTesterApplication</mainClass>
+            </configuration>
         </plugin>
     </plugins>
 </build>
+
 
 
 </project>
